@@ -1,4 +1,4 @@
-
+[
 <!-- ============================================================ -->
 <!--                    SANDARU MALSHAN                           -->
 <!--                    GITHUB PROFILE                            -->
@@ -432,3 +432,4 @@ console.log("Building ideas into reality 🚀");
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:8B5CF6&height=120&section=footer&animation=twinkling" width="100%" alt="Footer"/>
 
 </div>
+](https://github.com/SandaruMalshan96)
